@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+}
+
+.dark {
+  --bg: #0f172a;
+  --card: #0b1220;
+}
+
+html, body, #root {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  color: #0f172a;
+}
+.dark body {
+  color: #e6eef8;
+}
